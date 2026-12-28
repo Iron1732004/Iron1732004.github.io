@@ -56,6 +56,9 @@ h2{font:800 clamp(30px,4vw,46px)/1.1 Cairo,sans-serif;margin:0 0 12px;text-wrap:
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-size:24px}
 .brand img{width:40px;height:40px}
 .brand b{color:var(--red)}
+@font-face{font-family:IronWord;src:url(img/IronWord.ttf) format("truetype");font-weight:900}
+.brand .iw{font-family:IronWord,system-ui,sans-serif;font-weight:900;color:#fff;direction:ltr}
+.brand .iw i{font-style:normal;color:#2fb4ff}
 .nav nav{display:flex;gap:4px;margin-inline-start:auto;flex-wrap:wrap}
 .nav nav a{padding:8px 14px;border-radius:999px;text-decoration:none;color:var(--dim);font-weight:600}
 .nav nav a:hover{color:var(--ink);background:var(--card)}
@@ -64,7 +67,7 @@ h2{font:800 clamp(30px,4vw,46px)/1.1 Cairo,sans-serif;margin:0 0 12px;text-wrap:
 </style>
 <header class="nav">
   <div class="wrap">
-    <a class="brand lat" href="#top"><img src="img/icon.png" alt="">IRON<b>.</b>LIVE</a>
+    <a class="brand lat" href="#top"><img src="img/icon.png" alt=""><span class="iw"><i>IRON</i><b>.</b>LIVE</span></a>
     <nav aria-label="الأقسام">
       <a href="#games">الألعاب</a>
       <a href="#how">إزاي بيشتغل</a>
@@ -223,7 +226,7 @@ footer .brand img{width:30px;height:30px}
 </style>
 <footer>
   <div class="wrap">
-    <a class="brand lat" href="#top"><img src="img/icon.png" alt="">IRON<b>.</b>LIVE</a>
+    <a class="brand lat" href="#top"><img src="img/icon.png" alt=""><span class="iw"><i>IRON</i><b>.</b>LIVE</span></a>
     <span>ألعاب تفاعلية للايف تيك توك · Windows</span>
   </div>
 </footer>
